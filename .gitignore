@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated pipeline output (the committed sample lives in reports/sample_eval_report.md)
+reports/eval_report.md
+reports/content.json
+
+# Secrets / environment
+.env
+.env.*
+
+# OS
+.DS_Store

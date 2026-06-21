@@ -1,0 +1,28 @@
+[project]
+name = "ai-product-content-engine"
+version = "0.1.0"
+description = "Generate, SEO-optimise, and evaluate e-commerce product copy — with a quality eval harness."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Mircea Stegaru" }]
+keywords = ["llm", "content-generation", "seo", "evaluation", "ecommerce"]
+
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+content-engine = "content_engine.pipeline:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["content_engine"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

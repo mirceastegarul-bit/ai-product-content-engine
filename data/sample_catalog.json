@@ -1,0 +1,67 @@
+[
+  {
+    "sku": "CFE-1001",
+    "name": "Ceramic Pour-Over Dripper",
+    "brand": "Maris",
+    "category": "Pour-Over Dripper",
+    "attributes": {
+      "Material": "ceramic",
+      "Size": "1-4 cups",
+      "Filter": "cone paper filter",
+      "Colour": "matte white"
+    },
+    "keywords": ["pour-over dripper", "ceramic dripper", "cone dripper"]
+  },
+  {
+    "sku": "CFE-1002",
+    "name": "Gooseneck Electric Kettle",
+    "brand": "Corvo",
+    "category": "Electric Kettle",
+    "attributes": {
+      "Capacity": "0.9 L",
+      "Temperature control": "variable 40-100C",
+      "Material": "stainless steel",
+      "Base": "360 cordless"
+    },
+    "keywords": ["electric kettle", "gooseneck kettle", "variable temperature kettle"]
+  },
+  {
+    "sku": "CFE-1003",
+    "name": "Conical Burr Coffee Grinder",
+    "brand": "Atlas",
+    "category": "Coffee Grinder",
+    "attributes": {
+      "Burr type": "conical steel",
+      "Grind settings": "40 steps",
+      "Hopper": "250 g",
+      "Motor": "low-speed"
+    },
+    "keywords": ["coffee grinder", "burr grinder", "conical grinder"]
+  },
+  {
+    "sku": "CFE-1004",
+    "name": "Precision Pocket Scale",
+    "brand": "Vela",
+    "category": "Kitchen Scale",
+    "attributes": {
+      "Capacity": "2 kg",
+      "Resolution": "0.1 g",
+      "Timer": "built-in",
+      "Power": "USB-C rechargeable"
+    },
+    "keywords": ["coffee scale", "brewing scale", "0.1g scale"]
+  },
+  {
+    "sku": "CFE-1005",
+    "name": "Double-Wall Coffee Mug Set",
+    "brand": "Nyx",
+    "category": "Coffee Mug",
+    "attributes": {
+      "Volume": "350 ml",
+      "Material": "borosilicate glass",
+      "Pieces": "set of 2",
+      "Dishwasher safe": "yes"
+    },
+    "keywords": ["coffee mug", "double-wall mug", "glass mug"]
+  }
+]
